@@ -1,4 +1,4 @@
-Python 字典(Dictionary) get() 函数返回指定键的值，如果值不在字典中返回默认值None。
+Python 字典(Dictionary) `get()` 函数返回指定键的值，如果值不在字典中返回默认值None。
 
       #!/usr/bin/python
 
